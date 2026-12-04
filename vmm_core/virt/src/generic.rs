@@ -139,6 +139,8 @@ impl IsolationType {
 pub enum PageVisibility {
     /// The guest has exclusive access to the page, and no access from the host.
     Exclusive,
+    /// The guest has exclusive unmeasured access to the page, and no access from the host.
+    ExclusiveUnmeasured,
     /// The page has shared access with the guest and host.
     Shared,
     /// Page has secrets (TODO)
